@@ -1,7 +1,7 @@
 # Hi, I'm Sarah!
 
-I build data pipelines and local AI tools, often inspired by random ideas and rabbit holes.
-Most of my projects combine data engineering, AI/ML, NLP, and gaming.
+I hoard data, build pipelines, and create local AI tools. My ideas are endless, and I often go down rabbit holes.
+Most of my projects combine data engineering, AI/ML, and gaming.
 
 ## Selected work
 
@@ -15,14 +15,12 @@ Most of my projects combine data engineering, AI/ML, NLP, and gaming.
 - **[verbose-tribble](https://github.com/Jester-Head/verbose-tribble)** watches for new programs set to run at Windows startup.
   It schedules Sysinternals Autoruns and checks anything new against VirusTotal.
 
-## Tools I use
+## Skills and Tools
 
 **Data:** Python, PostgreSQL, pandas, Jupyter, httpx, BeautifulSoup<br>
 **AI:** LM Studio, Ollama, CrewAI, AutoGen, ChromaDB/RAG
 
-## About me
+## Links
 
-M.S. in Data Analytics, B.S. in Computer Science, and open to roles involving AI or data. I enjoy it all.
-I'm always up for talking about data, games, or anything else you find interesting!
-
-[LinkedIn](https://www.linkedin.com/in/sarahb114)
+[LinkedIn](https://www.linkedin.com/in/sarahb114)<br/>
+[Kaggle](https://www.kaggle.com/jesterhead)
