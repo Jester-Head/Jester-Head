@@ -6,7 +6,7 @@ Most of my projects combine data engineering, AI/ML, and gaming.
 ## Selected work
 
 - **[Epic Parse](https://github.com/Jester-Head/epic-parse)** is the project closest to me. I've played World of Warcraft since vanilla, and for a long time, players felt unheard.
-  It collects WoW community data into PostgreSQL: Blizzard forum posts, Raider.IO Mythic+ scores, and Blizzard Profile API data. I've gathered over a million forum posts so far.
+  It collects WoW community data into PostgreSQL: discussion posts, Raider.IO Mythic+ scores, and Blizzard Profile API data. I've gathered over a million posts so far.
   Raw responses are saved so parsers can be fixed and re-run without downloading everything again. It also tracks Mythic+ scores weekly and predicts end-of-season cutoffs.
   In Progress: turning data into AI personas that react to new features the way different kinds of players would.
 - **[ttrpg_crew](https://github.com/Jester-Head/ttrpg_crew)** is a solo D&D-inspired game powered by AI built with CrewAI, RAG, and local models.
